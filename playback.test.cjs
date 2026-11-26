@@ -20,7 +20,7 @@ class FakeAudioContext {
   }
 }
 
-const html = fs.readFileSync(path.join(__dirname, 'original.html'), 'utf8');
+const html = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/g)]
   .map((match) => match[1]);
 const makerIndex = scripts.findIndex((script) => script.includes('MusicMaker.createMusic ='));
@@ -123,6 +123,12 @@ test('nested brace loops preserve note order', () => {
       assert.equal(amplitudes.indexOf(Math.max(...amplitudes)), pitch);
     }
   }
+});
+
+test('semicolon exits only the current loop on its final pass', () => {
+  const expanded = render('c4 1 0 e4 1 0 g4 1 0 e4 1 0 c4 1 0 e4 1 0 g4 1 0 e4 1 0');
+  const repeated = render('{2 c4 1 0 {2 e4 1 0 ; g4 1 0}}');
+  assert.deepEqual(repeated, expanded);
 });
 
 test('score-only sine harmonics produce a decaying piano-like tone', () => {

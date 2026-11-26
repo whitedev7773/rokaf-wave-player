@@ -4,7 +4,7 @@ const vm = require('node:vm');
 
 const scorePath = process.argv[2];
 if (!scorePath) throw new Error('Usage: node verify-midi-playback.cjs SCORE.seq');
-const html = fs.readFileSync(path.join(__dirname, 'original.html'), 'utf8');
+const html = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
 const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/g)]
   .map((match) => match[1]);
 const makerIndex = scripts.findIndex((script) => script.includes('MusicMaker.createMusic ='));

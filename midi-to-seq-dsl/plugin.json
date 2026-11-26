@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "jkw04257773@gmail.com",
+    "name": "Jang Giwon"
+  },
+  "description": "Converts native MuseScore and MIDI playback into compact, timing-verified ROKAF Wave Player scores with piano and percussion sequencing.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "defaultPrompt": "첨부한 MIDI를 Sequence DSL 코드로 정밀 변환하고 마디별로 구분해줘.",
+        "developerName": "Jang Giwon",
+        "displayName": "MIDI to Sequence DSL",
+        "longDescription": "MSCZ와 MIDI를 Wave Player 악보로 변환합니다. 피아노 양손과 드럼 음별 Seq를 구분하고, 가사 주석과 재생 타이밍 검증을 지원합니다.",
+        "shortDescription": "MuseScore와 MIDI를 Wave Player 악보로 변환"
+      }
+    }
+  },
+  "name": "midi-to-seq-dsl",
+  "version": "0.8.1"
+}
