@@ -125,6 +125,12 @@ test('nested brace loops preserve note order', () => {
   }
 });
 
+test('semicolon exits only the current loop on its final pass', () => {
+  const expanded = render('c4 1 0 e4 1 0 g4 1 0 e4 1 0 c4 1 0 e4 1 0 g4 1 0 e4 1 0');
+  const repeated = render('{2 c4 1 0 {2 e4 1 0 ; g4 1 0}}');
+  assert.deepEqual(repeated, expanded);
+});
+
 test('score-only sine harmonics produce a decaying piano-like tone', () => {
   const samples = renderSheet(
     '- Main\n~sin1:1 +sin1.002:0.18 +sin2.003:0.32 +sin3.009:0.13 +sin4.018:0.07 +sin5.03:0.035\n' +

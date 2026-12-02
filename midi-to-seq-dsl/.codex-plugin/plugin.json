@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "defaultPrompt": "\ucca8\ubd80\ud55c MIDI\ub97c Sequence DSL \ucf54\ub4dc\ub85c \uc815\ubc00 \ubcc0\ud658\ud558\uace0 \ub9c8\ub514\ubcc4\ub85c \uad6c\ubd84\ud574\uc918.",
+    "developerName": "Jang Giwon",
+    "displayName": "MIDI to Sequence DSL",
+    "longDescription": "MSCZ\uc640 MIDI\ub97c Wave Player \uc545\ubcf4\ub85c \ubcc0\ud658\ud569\ub2c8\ub2e4. \ud53c\uc544\ub178 \uc591\uc190\uacfc \ub4dc\ub7fc \uc74c\ubcc4 Seq\ub97c \uad6c\ubd84\ud558\uace0, \uac00\uc0ac \uc8fc\uc11d\uacfc \uc7ac\uc0dd \ud0c0\uc774\ubc0d \uac80\uc99d\uc744 \uc9c0\uc6d0\ud569\ub2c8\ub2e4.",
+    "shortDescription": "MuseScore\uc640 MIDI\ub97c Wave Player \uc545\ubcf4\ub85c \ubcc0\ud658"
+  },
+  "name": "midi-to-seq-dsl",
+  "version": "0.8.1",
+  "description": "Converts native MuseScore and MIDI playback into compact, timing-verified ROKAF Wave Player scores with piano and percussion sequencing.",
+  "author": {
+    "name": "Jang Giwon",
+    "email": "jkw04257773@gmail.com"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}
